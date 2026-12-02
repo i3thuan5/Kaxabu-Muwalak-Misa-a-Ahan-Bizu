@@ -4,7 +4,7 @@
 #
 #    pip-compile
 #
-asgiref==3.7.1
+asgiref==3.12.1
     # via django
 boto3==1.26.139
     # via -r requirements.in
@@ -14,7 +14,7 @@ botocore==1.29.139
     #   s3transfer
 certifi==2024.7.4
     # via sentry-sdk
-django==4.2.16
+django==5.2.17
     # via
     #   -r requirements.in
     #   django-cors-headers
